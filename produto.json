@@ -1,0 +1,7 @@
+{
+  "nome": "Tribo FreshRSS",
+  "versao": "1.0.0",
+  "categoria": "Internet",
+  "descricao": "Leitor web de RSS, Atom e Newsletters baseado no FreshRSS.",
+  "licenca": "AGPL-3.0"
+}

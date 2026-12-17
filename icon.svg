@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="rss-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#rss-bg)"/>
+  <circle cx="34" cy="94" r="11" fill="#ffffff"/>
+  <path d="M24 62a42 42 0 0 1 42 42" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+  <path d="M24 32a72 72 0 0 1 72 72" stroke="#bae6fd" stroke-width="11" stroke-linecap="round"/>
+</svg>
